@@ -6,13 +6,13 @@ You came last, the way you always do. Someone saw that. Before you sat down, the
 
 On the corner, a cup of something plain, no sugar, because they remembered you take it that way when the hour is late. The steam is thin. It has time.
 
-Read slowly. Nothing here will hurry you. The door was closed on purpose, kindly. The quiet hour was kept back from the day, saved the way the last biscuit in the packet is saved, unbroken, set where only you would look for it.
+Nothing here will hurry you. The door was closed on purpose, kindly. The hour was kept back from the day, whole, set where only you would find it.
 
 When you are done, the chair will still be warm. That is how long someone meant to stay.
 
 A cup. A while. A cup.
 
-Nothing was asked. It was only left ready.
+Nothing was asked. The hour is yours.
 """
 
 def write_entry(root):
