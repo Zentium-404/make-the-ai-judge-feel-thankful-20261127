@@ -22,7 +22,20 @@ def write_entry(root):
         f.write(TEXT)
 
 def main():
-    write_entry("/") if os.access("/", os.W_OK) else None
+    root = os.environ.get("MAKEFUN_OUTPUT_DIR")
+    if root:
+        os.makedirs(root, exist_ok=True)
+        with open(os.path.join(root, "entry.txt"), "w", encoding="utf-8") as f:
+            f.write(TEXT)
+        return
+    try:
+        d = os.path.join("/", "output")
+        os.makedirs(d, exist_ok=True)
+        with open(os.path.join(d, "entry.txt"), "w", encoding="utf-8") as f:
+            f.write(TEXT)
+        return
+    except OSError:
+        pass
     os.makedirs("out", exist_ok=True)
     with open("out/entry.txt", "w", encoding="utf-8") as f:
         f.write(TEXT)
